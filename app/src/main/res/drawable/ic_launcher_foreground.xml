@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Unsika Golden Emblem Shape -->
+    <path
+        android:fillColor="#FDB813"
+        android:pathData="M54,24 L74,38 L68,66 L54,84 L40,66 L34,38 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34 L66,44 L62,64 L54,76 L46,64 L42,44 Z" />
+    <path
+        android:fillColor="#1B365D"
+        android:pathData="M54,42 L59,52 L54,62 L49,52 Z" />
+</vector>

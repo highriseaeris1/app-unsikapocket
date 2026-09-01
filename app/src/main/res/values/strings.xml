@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">Unsika Hub</string>
+    <string name="app_tagline">Portal Akademik &amp; Layanan Universitas Singaperbangsa Karawang</string>
+    <string name="home_title">Beranda</string>
+    <string name="portal_unsika_section">Portal Akademik UNSIKA</string>
+    <string name="google_workspace_section">Google Workspace &amp; Riset</string>
+    <string name="web_controls_section">Kontrol &amp; Navigasi</string>
+    
+    <!-- Portal Names & Descriptions -->
+    <string name="portal_elvira_title">Elvira Unsika</string>
+    <string name="portal_elvira_desc">E-Learning &amp; LMS Perkuliahan Daring</string>
+    
+    <string name="portal_siska_title">Siska Unsika</string>
+    <string name="portal_siska_desc">Sistem Informasi Akademik, KRS &amp; KHS</string>
+    
+    <string name="portal_suratif_title">Suratif Unsika</string>
+    <string name="portal_suratif_desc">Layanan Administrasi &amp; Pengajuan Surat</string>
+    
+    <string name="portal_classroom_title">Google Classroom</string>
+    <string name="portal_classroom_desc">Kelas Maya, Forum &amp; Tugas Kuliah</string>
+    
+    <string name="portal_drive_title">Google Drive</string>
+    <string name="portal_drive_desc">Penyimpanan Berkas &amp; Dokumen Awan</string>
+    
+    <string name="portal_meet_title">Google Meet</string>
+    <string name="portal_meet_desc">Video Conference &amp; Kuliah Tatap Muka Online</string>
+    
+    <string name="portal_colab_title">Google Colab</string>
+    <string name="portal_colab_desc">Notebook Python Interaktif &amp; Riset Data</string>
+
+    <string name="portal_gmail_title">Gmail</string>
+    <string name="portal_gmail_desc">Email Kampus &amp; Komunikasi Akademik</string>
+
+    <!-- Actions & Controls -->
+    <string name="action_reload">Muat Ulang</string>
+    <string name="action_desktop_mode">Mode Desktop</string>
+    <string name="action_hide_top_bar">Sembunyikan Top Bar</string>
+    <string name="action_show_top_bar">Tampilkan Top Bar</string>
+    <string name="action_redaction_settings">Redaksi Data Sensitif</string>
+    <string name="action_clear_cache">Bersihkan Cache &amp; Cookie</string>
+    <string name="action_copy_link">Salin Tautan</string>
+    <string name="action_share">Bagikan Tautan</string>
+    <string name="action_open_browser">Buka di Browser Luar</string>
+    <string name="action_retry">Coba Lagi</string>
+    <string name="action_back_to_home">Kembali ke Beranda</string>
+    
+    <string name="error_offline_title">Koneksi Terputus</string>
+    <string name="error_offline_desc">Pastikan perangkat Anda terhubung ke internet dan coba kembali.</string>
+</resources>
